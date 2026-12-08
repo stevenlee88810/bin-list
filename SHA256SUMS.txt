@@ -1,0 +1,2 @@
+e6eb97f30908f6c48abe6e8db99d10090ee656a903b10fa914cd0a138888355b  lilygo-t2can_full_v1.0.0.bin
+1d8e496f78f423cf589cbcdcea5ec447adb0a203c25975aeef4841e325afa3b1  lilygo-t2can_ota_v1.0.0.bin
