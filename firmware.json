@@ -9,14 +9,14 @@
       "assets": {
         "ota": {
           "name": "lilygo-t2can_ota_v1.0.0.bin",
-          "url": "https://raw.githubusercontent.com/stevenlee88810/bin-list/main/lilygo-t2can_ota_v1.0.0.bin",
+          "url": "https://raw.githubusercontent.com/stevenlee88810/bin-list/master/lilygo-t2can_ota_v1.0.0.bin",
           "size": 2189200,
           "sha256": "1d8e496f78f423cf589cbcdcea5ec447adb0a203c25975aeef4841e325afa3b1",
           "use": "/update (app-only image, what the app uploads)"
         },
         "full": {
           "name": "lilygo-t2can_full_v1.0.0.bin",
-          "url": "https://raw.githubusercontent.com/stevenlee88810/bin-list/main/lilygo-t2can_full_v1.0.0.bin",
+          "url": "https://raw.githubusercontent.com/stevenlee88810/bin-list/master/lilygo-t2can_full_v1.0.0.bin",
           "size": 2254736,
           "sha256": "e6eb97f30908f6c48abe6e8db99d10090ee656a903b10fa914cd0a138888355b",
           "use": "first-time / recovery USB flash from 0x0"
