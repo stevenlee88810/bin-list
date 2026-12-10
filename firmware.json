@@ -5,20 +5,20 @@
     {
       "version": "v1.1.0",
       "board_id": "lilygo-t2can",
-      "release_date": "",
+      "release_date": "2026-12-08T17:32:10Z",
       "assets": {
         "full": {
           "name": "lilygo-t2can_full_v1.1.0.bin",
           "url": "https://raw.githubusercontent.com/stevenlee88810/bin-list/master/lilygo-t2can_full_v1.1.0.bin",
-          "size": 2436528,
-          "sha256": "d80a08b9d3363421eff8a83bdaad4cf2e35895aa8f1212d9125e651286879b83",
+          "size": 2261872,
+          "sha256": "765e46cee73c3f8db104f02425386ada43ad2caefc7af29256719057456816dc",
           "use": "first-time / recovery USB flash from 0x0"
         },
         "ota": {
           "name": "lilygo-t2can_ota_v1.1.0.bin",
           "url": "https://raw.githubusercontent.com/stevenlee88810/bin-list/master/lilygo-t2can_ota_v1.1.0.bin",
-          "size": 2370992,
-          "sha256": "31fba2733c285be234a244121cac53c0db703696986b188c456aaa824d055992",
+          "size": 2196336,
+          "sha256": "c11cd6e320e81d26c33e0f2e22aab9fb9c3de5f0568cc093565e8cc44dd1e438",
           "use": "/update (app-only image)"
         }
       }
