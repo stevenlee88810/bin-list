@@ -3,6 +3,27 @@
   "note": "APP 读取本文件列出可用固件。所有 URL 均为本仓库 raw 直链，无需认证。",
   "firmware": [
     {
+      "version": "v1.1.0",
+      "board_id": "lilygo-t2can",
+      "release_date": "",
+      "assets": {
+        "full": {
+          "name": "lilygo-t2can_full_v1.1.0.bin",
+          "url": "https://raw.githubusercontent.com/stevenlee88810/bin-list/master/lilygo-t2can_full_v1.1.0.bin",
+          "size": 2436528,
+          "sha256": "d80a08b9d3363421eff8a83bdaad4cf2e35895aa8f1212d9125e651286879b83",
+          "use": "first-time / recovery USB flash from 0x0"
+        },
+        "ota": {
+          "name": "lilygo-t2can_ota_v1.1.0.bin",
+          "url": "https://raw.githubusercontent.com/stevenlee88810/bin-list/master/lilygo-t2can_ota_v1.1.0.bin",
+          "size": 2370992,
+          "sha256": "31fba2733c285be234a244121cac53c0db703696986b188c456aaa824d055992",
+          "use": "/update (app-only image)"
+        }
+      }
+    },
+    {
       "version": "v1.0.0",
       "board_id": "lilygo-t2can",
       "release_date": "2026-12-09",
