@@ -4,22 +4,22 @@
   "firmware": [
     {
       "version": "v3.46.3-S3",
-      "board_id": "tesla-p4can-ultra-s3",
-      "release_date": "2026-12-17T16:17:31Z",
-      "note": "ESP32-S3 3CAN（SP3S3）车控固件。full 为 16MB 整片镜像，从 0x0 烧写会清空 NVS（路由器列表、接线自检结果）；日常升级请用 ota。",
+      "board_id": "tesla-s3can-ultra-s3",
+      "release_date": "2026-12-17T16:49:42Z",
+      "note": "ESP32-S3 3CAN（SP3S3）车控固件。full 为 16MB 整片镜像，从 0x0 烧写会清空 NVS（路由器列表、接线自检结果）；日常升级请用 ota。设备名已由 P4 改为 S3：AP 热点为 S3-CAN-xxxx，BLE 名为 S3-CAN-Ultra / S3-CAN_S3XY_MULTI。",
       "assets": {
         "full": {
-          "name": "tesla-p4can-ultra-s3_full_v3.46.3-S3.bin",
-          "url": "https://raw.githubusercontent.com/stevenlee88810/bin-list/master/tesla-p4can-ultra-s3_full_v3.46.3-S3.bin",
+          "name": "tesla-s3can-ultra-s3_full_v3.46.3-S3.bin",
+          "url": "https://raw.githubusercontent.com/stevenlee88810/bin-list/master/tesla-s3can-ultra-s3_full_v3.46.3-S3.bin",
           "size": 16777216,
-          "sha256": "3487fdc17e377b5d13a93015b55217f1e20926304ac95ea2b9b8dad2c37886ee",
+          "sha256": "4cff638135ea4bf851e3dd90f829e9bdda93366e85ae35ac80e631ca8f6ea1f4",
           "use": "first-time / recovery USB flash from 0x0"
         },
         "ota": {
-          "name": "tesla-p4can-ultra-s3_ota_v3.46.3-S3.bin",
-          "url": "https://raw.githubusercontent.com/stevenlee88810/bin-list/master/tesla-p4can-ultra-s3_ota_v3.46.3-S3.bin",
+          "name": "tesla-s3can-ultra-s3_ota_v3.46.3-S3.bin",
+          "url": "https://raw.githubusercontent.com/stevenlee88810/bin-list/master/tesla-s3can-ultra-s3_ota_v3.46.3-S3.bin",
           "size": 1821200,
-          "sha256": "d1ff19c001d920944f9dcba37db06604f28cd5c8c7aafd493ee04637aa1f0836",
+          "sha256": "eec061e8f3b1f6d943f00792b6d3c54c55ec3dc28dfa86d8d82b2e2d90b11828",
           "use": "/update (app-only image)"
         }
       }
